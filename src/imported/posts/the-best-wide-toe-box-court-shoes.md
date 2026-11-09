@@ -9,7 +9,7 @@ sourceType: Artículo
 contentType: Artículo
 sourceId: 42266
 sourceSlug: the-best-wide-toe-box-court-shoes
-sourceModified: '2026-09-25T18:00:00'
+sourceModified: '2026-11-09T00:00:00Z'
 image: "/assets/images/guides/zapatillas-pista-puntera-ancha.png"
 imageAlt: "Jugadora ajustando unas zapatillas con puntera ancha sobre una pista"
 tags: ["listas", "deportes-de-pista", "tenis", "pickleball", "puntera-ancha"]

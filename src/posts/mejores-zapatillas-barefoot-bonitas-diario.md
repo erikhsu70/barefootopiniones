@@ -17,6 +17,7 @@ faqItems:
     answer: "Pueden servir si el ajuste es correcto y la suela encaja con tu adaptación y el uso previsto."
   - question: "¿Barefoot significa siempre extraancho?"
     answer: "No. La anchura y el volumen cambian entre marcas y modelos, por lo que conviene revisar medidas internas."
+sourceModified: '2026-11-09T00:00:00Z'
 ---
 Encontrar zapatillas barefoot comodas es cada vez mas facil; encontrar un par que ademas encaje con un armario normal requiere mirar algo mas que la etiqueta. La puntera, la altura visual de la suela, los materiales y el color determinan si una zapatilla funciona con vaqueros y sudadera o tambien con blazer, vestido y pantalon de vestir.
 

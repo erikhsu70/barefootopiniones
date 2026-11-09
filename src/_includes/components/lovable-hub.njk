@@ -21,7 +21,7 @@
           {% if (post | featuredImage) %}<img src="{{ (post | featuredImage) }}" alt="{{ (post | featuredImageAlt) or post.data.title }}" loading="{% if loop.index <= 3 %}eager{% else %}lazy{% endif %}">{% endif %}
         </div>
         <div class="lov-category-card__body">
-          <time class="lov-card-date" datetime="{{ post.date | htmlDateString }}">{{ post.date | readableDate }}</time>
+          <time class="lov-card-date" datetime="{{ (post.data.sourceModified or post.date) | htmlDateString }}">{{ (post.data.sourceModified or post.date) | readableDate }}</time>
           <h2>{{ post.data.title }}</h2>
           {% if post.data.description %}<p>{{ post.data.description | cleanSummary }}</p>{% endif %}
         </div>

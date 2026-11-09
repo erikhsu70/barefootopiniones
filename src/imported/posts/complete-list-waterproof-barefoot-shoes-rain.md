@@ -11,7 +11,7 @@ sourceType: Artículo
 contentType: Artículo
 sourceId: 9029
 sourceSlug: complete-list-waterproof-barefoot-shoes-rain
-sourceModified: '2026-06-23T00:14:34'
+sourceModified: '2026-11-09T00:00:00Z'
 image: "/assets/generated/featured/posts/complete-list-waterproof-barefoot-shoes-rain.jpg"
 imageAlt: "Imagen destacada de Las mejores botas de lluvia impermeable y zapatos"
 tags:

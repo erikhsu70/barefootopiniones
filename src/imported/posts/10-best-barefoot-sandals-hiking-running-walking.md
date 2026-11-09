@@ -10,7 +10,7 @@ sourceType: Artículo
 contentType: Artículo
 sourceId: 19059
 sourceSlug: 10-best-barefoot-sandals-hiking-running-walking
-sourceModified: '2026-06-23T00:15:27'
+sourceModified: '2026-11-09T00:00:00Z'
 image: "/assets/generated/featured/posts/10-best-barefoot-sandals-hiking-running-walking.jpg"
 imageAlt: "Imagen destacada de Las mejores sandalias barefoot para las AVENTURAS en 2026."
 tags:

@@ -9,7 +9,7 @@ sourceType: Artículo
 contentType: Artículo
 sourceId: 38379
 sourceSlug: the-best-barefoot-sandals-for-kids
-sourceModified: '2026-09-25T15:00:00'
+sourceModified: '2026-11-09T00:00:00Z'
 image: "/assets/images/guides/sandalias-barefoot-ninos-verano.png"
 imageAlt: "Selección de sandalias barefoot infantiles para el verano"
 tags: ["listas", "ninos", "sandalias", "verano", "puntera-ancha"]

@@ -544,7 +544,7 @@ function normalizeSitemapPath(path = "") {
 }
 
 function sitemapLastmod(item = {}) {
-  const value = item.lastmod || item.date || item.data?.updated || item.data?.sourceModified || item.data?.date;
+  const value = item.lastmod || item.data?.updated || item.data?.sourceModified || item.date || item.data?.date;
   if (!value) return null;
   const parsed = new Date(value);
   return Number.isNaN(parsed.getTime()) ? null : parsed.toISOString();

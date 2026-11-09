@@ -20,6 +20,7 @@ faqItems:
     answer: "Altra Escalante 4 es una buena transición si quieres drop cero y puntera amplia con amortiguación. No es barefoot pura, pero permite acumular más volumen sobre asfalto."
   - question: "¿Las alternativas tallan igual que Xero?"
     answer: "No. Incluso dentro de Xero el ajuste cambia según el modelo. Mide tus pies y consulta la tabla específica de cada zapatilla antes de comprar."
+sourceModified: '2026-11-09T00:00:00Z'
 ---
 
 1. Freet Pace

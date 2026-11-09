@@ -1,0 +1,782 @@
+{
+  "source": "https://barefootopiniones.com/mejores-zapatos-barefoot/",
+  "created": "2026-11-09",
+  "queue": [
+    {
+      "url": "/mejores-zapatillas-barefoot-hombre-espana/",
+      "title": "Mejores zapatillas barefoot para hombre en España",
+      "file": "src/posts/mejores-zapatillas-barefoot-hombre-espana.md",
+      "priority": 0,
+      "status": "pending_deployment",
+      "updated": "2026-11-09"
+    },
+    {
+      "url": "/mejores-zapatillas-barefoot-mujer-espana/",
+      "title": "Mejores zapatillas barefoot para mujer en España",
+      "file": "src/posts/mejores-zapatillas-barefoot-mujer-espana.md",
+      "priority": 0,
+      "status": "pending_deployment",
+      "updated": "2026-11-09"
+    },
+    {
+      "url": "/mejores-alternativas-xero-shoes/",
+      "title": "8 mejores alternativas a Xero Shoes en 2026",
+      "file": "src/posts/mejores-alternativas-xero-shoes.md",
+      "priority": 0,
+      "status": "pending_deployment",
+      "updated": "2026-11-09"
+    },
+    {
+      "url": "/mejores-zapatillas-barefoot-bonitas-diario/",
+      "title": "Las 10 mejores zapatillas barefoot bonitas para vestir a diario",
+      "file": "src/posts/mejores-zapatillas-barefoot-bonitas-diario.md",
+      "priority": 0,
+      "status": "pending_deployment",
+      "updated": "2026-11-09"
+    },
+    {
+      "url": "/mejores-zapatillas-pista-puntera-ancha/",
+      "title": "Los mejores zapatos de la caja del pie para jugadores conscientes",
+      "file": "src/imported/posts/the-best-wide-toe-box-court-shoes.md",
+      "priority": 0,
+      "status": "pending_deployment",
+      "updated": "2026-11-09"
+    },
+    {
+      "url": "/mejores-sandalias-barefoot-ninos/",
+      "title": "Las mejores sandalias barefoot para niños",
+      "file": "src/imported/posts/the-best-barefoot-sandals-for-kids.md",
+      "priority": 0,
+      "status": "pending_deployment",
+      "updated": "2026-11-09"
+    },
+    {
+      "url": "/favoritos-barefoot-primavera-2026/",
+      "title": "Mis zapatos barefoot favoritos para la primavera de 2026",
+      "file": "src/imported/posts/spring-2026-favorites-but-make-it-barefoot-shoes.md",
+      "priority": 0,
+      "status": "pending_deployment",
+      "updated": "2026-11-09"
+    },
+    {
+      "url": "/mejores-zapatos-puntera-ancha-no-barefoot/",
+      "title": "Los mejores zapatos con puntera ancha que no son barefoot",
+      "file": "src/imported/posts/the-best-wide-toe-box-shoes-that-arent-barefoot.md",
+      "priority": 0,
+      "status": "pending_deployment",
+      "updated": "2026-11-09"
+    },
+    {
+      "url": "/mejor-calzado-barefoot-impermeable/",
+      "title": "Las mejores botas de lluvia impermeable y zapatos",
+      "file": "src/imported/posts/complete-list-waterproof-barefoot-shoes-rain.md",
+      "priority": 0,
+      "status": "pending_deployment",
+      "updated": "2026-11-09"
+    },
+    {
+      "url": "/mejores-sandalias-barefoot-aventura-2026/",
+      "title": "Las mejores sandalias barefoot para las aventuras en 2026",
+      "file": "src/imported/posts/10-best-barefoot-sandals-hiking-running-walking.md",
+      "priority": 0,
+      "status": "pending_deployment",
+      "updated": "2026-11-09"
+    },
+    {
+      "url": "/mejores-sandalias-barefoot-mujer/",
+      "title": "Las mejores sandalias barefoot con estilo para mujer",
+      "file": "src/imported/posts/10-best-stylish-barefoot-sandals-for-women.md",
+      "priority": 0
+    },
+    {
+      "url": "/sandalias-barefoot-alternativas-birkenstock/",
+      "title": "Alternativas barefoot a las sandalias Birkenstock",
+      "file": "src/imported/posts/better-than-birkenstocks-the-sandals-im-wearing-instead.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-zapatos-barefoot-vestir-hombre/",
+      "title": "Los mejores zapatos barefoot de vestir para hombre",
+      "file": "src/imported/posts/barefoot-minimalist-dress-shoes-men.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-botas-barefoot-ninos/",
+      "title": "Las mejores botas de invierno barefoot para niños que juegan",
+      "file": "src/imported/posts/barefoot-minimalist-kids-boots.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-gente-aire-libre/",
+      "title": "Los mejores zapatos para gente al aire libre",
+      "file": "src/imported/posts/best-barefoot-hiking-boots-zero-drop-flexible.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-uso-diario-pies-extraanchos/",
+      "title": "Los mejores zapatos de uso diario para pies extraanchos",
+      "file": "src/imported/posts/the-best-shoes-for-extra-wide-feet.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-botas-chelsea-barefoot-no-aplastan/",
+      "title": "Las mejores botas de Chelsea barefoot que no aplastan tus dedos",
+      "file": "src/imported/posts/the-best-barefoot-chelsea-boots-wear-this-not-that.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-botas-militares-barefoot-con-puntera/",
+      "title": "Las mejores botas militares barefoot con puntera ancha",
+      "file": "src/imported/posts/best-zero-drop-barefoot-combat-boots.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-botas-barefoot-otono-cada-dia/",
+      "title": "Las mejores botas barefoot para el otoño de cada día",
+      "file": "src/imported/posts/10-best-barefoot-boots-for-everyday-fall-winter.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-apartamentos-mary-jane-ballet-2026/",
+      "title": "Los mejores apartamentos Mary Jane y Ballet para 2026",
+      "file": "src/imported/posts/barefoot-ballet-flats-women.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-mocasines-barefoot-no-aprietan-dedos/",
+      "title": "Los mejores mocasines barefoot que no aprietan los dedos",
+      "file": "src/imported/posts/barefoot-loafers-that-dont-pinch-your-toes.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-botas-trabajo-ancho-no-mataran-pies/",
+      "title": "Las mejores botas de trabajo ancho que no matarán tus pies",
+      "file": "src/imported/posts/best-wide-work-boots.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-barefoot-gimnasio/",
+      "title": "Los mejores zapatos barefoot para el gimnasio",
+      "file": "src/imported/posts/the-best-barefoot-shoes-for-the-gym.md",
+      "priority": 0
+    },
+    {
+      "url": "/alternativas-barefoot-varias-marcas-calzado/",
+      "title": "Alternativas barefoot a varias marcas de calzado populares",
+      "file": "src/imported/posts/swap-these-popular-brands-for-barefoot-shoes-your-feet-will-thank-you.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-barefoot-bebes-ninos-pequenos/",
+      "title": "Los mejores zapatos barefoot para bebés y niños pequeños",
+      "file": "src/imported/posts/the-best-barefoot-shoes-for-babies-toddlers.md",
+      "priority": 0
+    },
+    {
+      "url": "/opinion-groundies-mejor-marca-barefoot-amantes/",
+      "title": "Mi opinión honesta sobre Groundies: tallas, ventajas y mejores modelos",
+      "file": "src/imported/posts/groundies-review-the-best-barefoot-shoe-brand-for-fashionistas.md",
+      "priority": 0
+    },
+    {
+      "url": "/opinion-barebarics-mejores-zapatillas-gruesas/",
+      "title": "Barebarics opiniones 2026: tallas, ajuste y mejores modelos",
+      "file": "src/imported/posts/barebarics-review-best-chunky-barefoot-sneakers.md",
+      "priority": 0
+    },
+    {
+      "url": "/10-mejores-barefoot-asequibles-adultos/",
+      "title": "Los 10 mejores zapatos barefoot asequibles para adultos",
+      "file": "src/imported/posts/the-10-best-affordable-barefoot-shoes-for-adults.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-barefoot-sin-cordones-dia-dia/",
+      "title": "Los mejores zapatos barefoot sin cordones para el día a día",
+      "file": "src/imported/posts/the-best-barefoot-slip-on-shoes.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-barefoot-pies-sanos/",
+      "title": "Los mejores zapatos barefoot para pies sanos",
+      "file": "src/imported/posts/10-best-barefoot-running-shoes-for-healthy-feet.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-calcetines-amistosos-pie-no-squish/",
+      "title": "Los Mejores Calcetines Amistosos del Pie que No Squish Your Toes",
+      "file": "src/imported/posts/best-foot-friendly-socks-dont-squish-your-toes.md",
+      "priority": 0
+    },
+    {
+      "url": "/10-mejores-barefoot-vestir-con-estilo-mujer/",
+      "title": "Los 10 mejores zapatos barefoot de vestir con estilo para mujer",
+      "file": "src/imported/posts/the-10-best-stylish-barefoot-dress-shoes-for-women.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-marcas-barefoot-personalizados-pies/",
+      "title": "Las mejores marcas de zapatos barefoot personalizados para pies difíciles",
+      "file": "src/imported/posts/custom-barefoot-shoe-brands-for-hard-to-fit-feet.md",
+      "priority": 0
+    },
+    {
+      "url": "/opinion-barefoot-saguaro-zapatillas-deportivas/",
+      "title": "Guía de Saguaro barefoot: tallas, ajuste y mejores modelos económicos",
+      "file": "src/imported/posts/saguaro-barefoot-shoes-review-affordable-sneakers-whole-family.md",
+      "priority": 0
+    },
+    {
+      "url": "/opinion-sandalias-keota-ninos-unshoes-mejores/",
+      "title": "Mi opinión sobre las sandalias Keota para niños de Unshoes: mejores que las chanclas",
+      "file": "src/imported/posts/unshoes-childrens-keota-sandals-review.md",
+      "priority": 0
+    },
+    {
+      "url": "/opinion-carets-barefoot-elegantes-hombres/",
+      "title": "Carets opiniones 2026: tallas y mejores zapatos barefoot de vestir",
+      "file": "src/imported/posts/carets-review-barefoot-dress-shoes-men.md",
+      "priority": 0
+    },
+    {
+      "url": "/8-mejores-botas-barefoot-veganas-invierno/",
+      "title": "Las 8 mejores botas barefoot veganas para el invierno",
+      "file": "src/imported/posts/the-8-best-vegan-barefoot-winter-boots.md",
+      "priority": 0
+    },
+    {
+      "url": "/opinion-shapen-mejores-zapatos-vestir-barefoot/",
+      "title": "Mi opinión sobre Shapen: los mejores zapatos de vestir barefoot para mujeres",
+      "file": "src/imported/posts/shapen-review-barefoot-dress-shoes-women.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-marcas-barefoot-segun-tipo-pie/",
+      "title": "Las mejores marcas de calzado barefoot según tu tipo de pie",
+      "file": "src/imported/posts/best-barefoot-shoes-foot-type.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-marcas-barefoot-minimalistas/",
+      "title": "Las mejores marcas de zapatos barefoot y minimalistas para principiantes",
+      "file": "src/imported/posts/best-barefoot-minimalist-shoe-brands-beginners.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-marcas-barefoot-minimalista/",
+      "title": "Las mejores marcas de calzado barefoot y minimalista",
+      "file": "src/imported/posts/best-barefoot-minimalist-shoe-brands.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-barefoot-encontrados-etsy/",
+      "title": "Los mejores zapatos barefoot encontrados en Etsy",
+      "file": "src/imported/posts/etsy-barefoot-minimalist-shoes.md",
+      "priority": 0
+    },
+    {
+      "url": "/sandalias-barefoot-favoritas/",
+      "title": "Mis sandalias barefoot favoritas",
+      "file": "src/imported/posts/barefoot-sandals-top-picks.md",
+      "priority": 0
+    },
+    {
+      "url": "/botas-barefoot-favoritas/",
+      "title": "Mis botas barefoot favoritas",
+      "file": "src/imported/posts/barefoot-boots-top-picks.md",
+      "priority": 0
+    },
+    {
+      "url": "/mejores-zapateros-casuales-parecen-guay/",
+      "title": "Los mejores zapateros casuales que parecen guay",
+      "file": "src/imported/posts/best-barefoot-minimalist-sneakers.md",
+      "priority": 0
+    },
+    {
+      "url": "/barefoot-minimalistas-favoritos-ninos/",
+      "title": "Mis zapatos barefoot/minimalistas favoritos para niños",
+      "file": "src/imported/posts/barefoot-minimalist-kids-shoe-favorites.md",
+      "priority": 0
+    },
+    {
+      "url": "/merrell-wrapt-guia-senderismo-ligero/",
+      "title": "Guía de Merrell Wrapt: ajuste, senderismo ligero y alternativas",
+      "file": "src/posts/merrell-wrapt-guia-senderismo-ligero.md",
+      "priority": 1
+    },
+    {
+      "url": "/zapatillas-barefoot-con-estilo/",
+      "title": "15 zapatillas barefoot con estilo que no parecen deportivas",
+      "file": "src/posts/zapatillas-barefoot-con-estilo.md",
+      "priority": 1
+    },
+    {
+      "url": "/zapatillas-barefoot-alternativas-vans/",
+      "title": "15 zapatillas barefoot con más espacio que unas Vans",
+      "file": "src/imported/posts/15-barefoot-sneakers-that-are-better-than-vans.md",
+      "priority": 1
+    },
+    {
+      "url": "/barefoot-vestir-ninos/",
+      "title": "20 zapatos barefoot de vestir para niños",
+      "file": "src/imported/posts/barefoot-dress-shoes-for-kids.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-be-lenka-city-zapatillas-informales/",
+      "title": "Be Lenka City opiniones en 2026: tallas y alternativas actuales",
+      "file": "src/imported/posts/be-lenka-city-review-casual-barefoot-sneakers.md",
+      "priority": 1
+    },
+    {
+      "url": "/vibram-v-run-guia-running-minimalista/",
+      "title": "Guía de Vibram V-Run: running minimalista, tallas y transición",
+      "file": "src/posts/vibram-v-run-guia-running-minimalista.md",
+      "priority": 1
+    },
+    {
+      "url": "/altra-torin-9-opinion-honesta/",
+      "title": "Altra Torin 9: mi opinión honesta tras 27 km",
+      "file": "src/posts/altra-torin-9-opinion-honesta.md",
+      "priority": 1
+    },
+    {
+      "url": "/botas-barefoot-faye/",
+      "title": "Faye está aquí, y está poniendo tus otras botas celosas",
+      "file": "src/imported/posts/faye-is-here-and-shes-making-your-other-boots-jealous.md",
+      "priority": 1
+    },
+    {
+      "url": "/zapatillas-tolos-puntera-ancha/",
+      "title": "Nuevas zapatillas Tolos con puntera ancha y suela amortiguada",
+      "file": "src/imported/posts/new-wide-but-not-barefoot-sneakers-from-tolos.md",
+      "priority": 1
+    },
+    {
+      "url": "/botas-barefoot-invierno-nieve/",
+      "title": "Las botas barefoot más cálidas para caminar sobre nieve",
+      "file": "src/imported/posts/warmest-barefoot-winter-boots-zero-drop.md",
+      "priority": 1
+    },
+    {
+      "url": "/wildling-ranidae-botas-lluvia-barefoot-con/",
+      "title": "Wildling Ranidae: botas de lluvia barefoot con puntera ancha",
+      "file": "src/imported/posts/wildling-ranidae-the-best-wide-rain-boot-around.md",
+      "priority": 1
+    },
+    {
+      "url": "/mejor-barefoot-ninos-segun-temporada/",
+      "title": "El mejor calzado barefoot para niños según temporada y presupuesto",
+      "file": "src/imported/posts/best-barefoot-minimalist-kids-shoes.md",
+      "priority": 1
+    },
+    {
+      "url": "/barefoot-mas-elegantes-softstar-vintage-tie/",
+      "title": "Los zapatos barefoot más nuevos y elegantes: Softstar Vintage Tie Flats",
+      "file": "src/imported/posts/softstar-vintage-tie-barefoot-flats-anya.md",
+      "priority": 1
+    },
+    {
+      "url": "/zapatos-vestir-tomas-sullivent-lujo-une/",
+      "title": "Zapatos de vestir Tomás Sullivent: el lujo se une a la puntera ancha",
+      "file": "src/imported/posts/tomas-sullivent-dress-shoes-luxury-meets-wide-toe-box.md",
+      "priority": 1
+    },
+    {
+      "url": "/botas-otono-actuales-con-puntera-ancha/",
+      "title": "Botas de otoño actuales con puntera ancha",
+      "file": "src/imported/posts/trending-fall-boots-but-make-it-wide-toe-box.md",
+      "priority": 1
+    },
+    {
+      "url": "/softstar-camino-sandalias-comodas-quienes-usan/",
+      "title": "Softstar Camino: sandalias cómodas para quienes usan calzado barefoot",
+      "file": "src/imported/posts/softstar-camino-comfort-sandals-for-the-barefoot-shoe-wearer.md",
+      "priority": 1
+    },
+    {
+      "url": "/tienes-pies-extra-anchos-reemplaza-botas/",
+      "title": "¿Tienes pies extra anchos? Reemplaza tus botas de invierno con estas",
+      "file": "src/imported/posts/got-extra-wide-feet-replace-your-winter-boots-with-these.md",
+      "priority": 1
+    },
+    {
+      "url": "/botas-barefoot-shapen-otono-2023/",
+      "title": "Nuevas botas barefoot Shapen para el otoño de 2023",
+      "file": "src/imported/posts/new-shapen-barefoot-boots-for-fall-2023.md",
+      "priority": 1
+    },
+    {
+      "url": "/bahe-zapatillas-barefoot-correr-caminar-con/",
+      "title": "Bahe: zapatillas barefoot para correr y caminar con conexión a tierra",
+      "file": "src/imported/posts/bahe-barefoot-running-walking-shoes-grounding.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-sandalias-toetem-innovadoras-sandalias/",
+      "title": "Mi opinión sobre sandalias Toetem: innovadoras sandalias de aventura barefoot",
+      "file": "src/imported/posts/toetem-barefoot-adventure-sandals-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/me-encantan-zapatillas-deportivas-be-lenka/",
+      "title": "Por qué me encantan las zapatillas deportivas Be Lenka Elevate, aireadas y elegantes",
+      "file": "src/imported/posts/be-lenka-elevate-barefoot-sneakers-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-bearfoot-bruin-botas-trabajo-barefoot/",
+      "title": "Bearfoot Bruin opiniones 2026: ajuste y límites como bota de trabajo",
+      "file": "src/imported/posts/bearfoot-bruin-review-barefoot-work-boots-that-are-actually-functional.md",
+      "priority": 1
+    },
+    {
+      "url": "/zuecos-bedrock-mountain-zapatos-aventura/",
+      "title": "Zuecos Bedrock Mountain: los zapatos de aventura duraderos más nuevos",
+      "file": "src/imported/posts/bedrock-mountain-clogs-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/sandalias-crupon-2023-mas-bonitas-versatiles/",
+      "title": "Sandalias Crupon en 2023: más bonitas y versátiles que nunca",
+      "file": "src/imported/posts/crupon-sandals-2023-review-beautiful-versatile.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-xero-primavera-2023-senderismo/",
+      "title": "Mi opinión sobre Xero Shoes Primavera 2023: senderismo, informal y elegante",
+      "file": "src/imported/posts/xero-shoes-spring-2023-review-hiking-casual-dressy.md",
+      "priority": 1
+    },
+    {
+      "url": "/tip-toey-joey-zapatos-ninos-barefoot-quieren/",
+      "title": "Tip Toey Joey: zapatos para niños barefoot que realmente quieren usar",
+      "file": "src/imported/posts/tip-toey-joey-barefoot-kids-shoes-they-actually-want-to-wear.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-botas-barefoot-be-lenka-coleccion/",
+      "title": "Botas barefoot Be Lenka 2023: opiniones y equivalentes en 2026",
+      "file": "src/imported/posts/be-lenka-barefoot-boots-review-winter-2023-collection.md",
+      "priority": 1
+    },
+    {
+      "url": "/botas-lems-chelsea-como-alternativa-barefoot/",
+      "title": "Botas Lems Chelsea como alternativa barefoot a Blundstone",
+      "file": "src/imported/posts/lems-chelsea-boots-like-blundstones-but-better.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-coleccion-invierno-2022-xero/",
+      "title": "Mi opinión sobre la colección de invierno 2022 de Xero Shoes",
+      "file": "src/imported/posts/xero-shoes-winter-2022-all-new-models-reviewed-here.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-groundies-felicia-zapatos-planos/",
+      "title": "Groundies Felicia opiniones 2026: bailarina barefoot clásica y ajuste",
+      "file": "src/imported/posts/groundies-felicia-review-classic-flats-made-with-feet-in-mind.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-jan-jul-calzado-infantil-asequible/",
+      "title": "Mi opinión sobre Jan & Jul: calzado infantil asequible y respetuoso",
+      "file": "src/imported/posts/jan-jul-affordable-healthy-kids-shoe-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/barefoot-pies-anchos-guia-completa/",
+      "title": "zapatos barefoot para pies anchos: guía completa",
+      "file": "src/imported/posts/best-shoes-for-wide-feet.md",
+      "priority": 1
+    },
+    {
+      "url": "/aintap-feelbarefoot-barefoot-asequibles-hechos/",
+      "title": "Aintap Feelbarefoot: zapatos barefoot asequibles y hechos a mano",
+      "file": "src/imported/posts/feelbarefoot-affordable-handmade-barefoot-shoes.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-groundies-performance-zapatillas/",
+      "title": "Mi opinión sobre Groundies Performance: zapatillas barefoot de estilo retro",
+      "file": "src/imported/posts/groundies-performance-review-retro-barefoot-sneakers.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-ten-little-botas-lluvia-barefoot/",
+      "title": "Mi opinión sobre Ten Little: botas de lluvia barefoot asequibles para niños",
+      "file": "src/imported/posts/ten-little-kids-rain-boots-review-affordable-barefoot-rubber-boots.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-botas-groundies-liverpool-gx1/",
+      "title": "Mi opinión sobre las botas Groundies Liverpool GX1",
+      "file": "src/imported/posts/groundies-liverprool-gx1-boots-a-mini-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/sandalias-barefoot-crupon-con-estilo-vintage/",
+      "title": "Sandalias barefoot Crupon con estilo vintage",
+      "file": "src/imported/posts/crupon-barefoot-sandals-for-the-perfect-vintage-look.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-shamma-trailstars-mini/",
+      "title": "Mi opinión sobre Shamma TrailStars Mini",
+      "file": "src/imported/posts/shamma-trail-stars-mini-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-zuna-zapatillas-deporte-barefoot-ninos/",
+      "title": "Mi opinión sobre Zuna Shoes: zapatillas de deporte barefoot para niños grandes",
+      "file": "src/imported/posts/zuna-shoes-review-barefoot-sneakers-big-kids.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-sandalias-hazlo-xero-asequibles/",
+      "title": "Mi opinión sobre sandalias DIY de Xero Shoes: asequibles y fáciles de hacer",
+      "file": "src/imported/posts/xero-shoes-diy-sandal-review-affordable-and-easy-to-make.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-splay-freestyle-zapatillas-barefoot/",
+      "title": "Mi opinión sobre Splay Freestyle: zapatillas barefoot asequibles para toda la familia",
+      "file": "src/imported/posts/splay-freestyle-review-affordable-barefoot-sneakers.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-botas-lluvia-goma-asgard-bota-agua/",
+      "title": "Botas de lluvia Asgard opiniones 2026: talla, ajuste y límites",
+      "file": "src/imported/posts/asgard-rubber-rain-boot-review-affordable-zero-drop.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-sandalias-infantiles-vivobarefoot/",
+      "title": "Mi opinión sobre las sandalias infantiles Vivobarefoot Ababa",
+      "file": "src/imported/posts/vivobarefoot-kids-ababa-sandals-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-chala-sandalias-barefoot-clasicas/",
+      "title": "Mi opinión sobre Chala: sandalias barefoot clásicas",
+      "file": "src/imported/posts/chala-sandals-review-classic-barefoot-sandals.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-lisbeth-joe-london-mocasines-barefoot/",
+      "title": "Mi opinión sobre Lisbeth Joe London: mocasines barefoot con estilo",
+      "file": "src/imported/posts/lisbeth-joe-london-review-barefoot-loafers.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-altra-lone-peak-5-zapatillas/",
+      "title": "Altra Lone Peak 5 opiniones en 2026: ajuste, tallas y sucesora actual",
+      "file": "src/imported/posts/altra-lone-peak-review-minimalist-trail-running-shoes.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-whitin-zapatillas-deporte-barefoot/",
+      "title": "Mi opinión sobre Whitin: zapatillas de deporte barefoot baratas",
+      "file": "src/imported/posts/whitin-barefoot-sneakers-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-feelgrounds-patrol-botas-invierno/",
+      "title": "Feelgrounds Patrol opiniones 2026: botas barefoot de invierno veganas",
+      "file": "src/imported/posts/feelgrounds-patrol-review-vegan-barefoot-winter-boots.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-xero-xcursion-fusion-bota-senderismo/",
+      "title": "Mi opinión sobre Xero Xcursion Fusion: una bota de senderismo impermeable y de zero drop",
+      "file": "src/imported/posts/xero-xcursion-review-waterproof-barefoot-hiking-boot.md",
+      "priority": 1
+    },
+    {
+      "url": "/lista-completa-zapatillas-barefoot-correr-con/",
+      "title": "Lista completa de zapatillas barefoot para correr con zero drop",
+      "file": "src/imported/posts/zero-drop-barefoot-running-shoes.md",
+      "priority": 1
+    },
+    {
+      "url": "/barefoot-asequible-ninos-todos-presupuestos/",
+      "title": "Calzado barefoot asequible para niños y todos los presupuestos",
+      "file": "src/imported/posts/affordable-barefoot-shoes-for-kids.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-botas-invierno-barefoot-be-lenka-polar/",
+      "title": "Botas Be Lenka Polar, Nord, Sierra y Winter: opiniones 2026",
+      "file": "src/imported/posts/be-lenka-barefoot-winter-boots-review-polar-nord-sierra-winter.md",
+      "priority": 1
+    },
+    {
+      "url": "/botas-barefoot-extraanchas-hechas-mano-davinci/",
+      "title": "Nuevas botas barefoot extraanchas hechas a mano de DaVinci",
+      "file": "src/imported/posts/davinci-barefoot-boots-wide.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-zapatos-invierno-wildling-honeybear/",
+      "title": "Mi opinión sobre zapatos de invierno Wildling: Honeybear & Nessie",
+      "file": "src/imported/posts/wildling-shoes-winter-review-honeybear-nessie.md",
+      "priority": 1
+    },
+    {
+      "url": "/marcas-barefoot-regiones-mundo/",
+      "title": "Marcas de calzado barefoot por regiones del mundo",
+      "file": "src/imported/posts/barefoot-shoe-brands-by-region.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-gaucho-ninja-botas-barefoot-hechas/",
+      "title": "Gaucho Ninja opiniones 2026: botas barefoot hechas a mano y Goodyear",
+      "file": "src/imported/posts/gaucho-ninja-review-handmade-barefoot-boots.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-vivobarefoot-tracker-botas-montana/",
+      "title": "Mi opinión sobre Vivobarefoot Tracker: botas de montaña barefoot",
+      "file": "src/imported/posts/vivobarefoot-tracker-review-barefoot-hiking-boots.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-seis-marcas-sandalias-barefoot/",
+      "title": "Mi opinión sobre seis marcas de sandalias barefoot",
+      "file": "src/imported/posts/barefoot-sandals-brand-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/puede-barefoot-ayudar-con-dolor-pies/",
+      "title": "¿Puede el calzado barefoot ayudar con el dolor de pies?",
+      "file": "src/imported/posts/benefits-barefoot-minimalist-shoes.md",
+      "priority": 1
+    },
+    {
+      "url": "/sandalias-puesta-tierra-earth-runners-opinion/",
+      "title": "Sandalias de puesta a tierra Earth Runners: mi opinión",
+      "file": "src/imported/posts/earth-runners-barefoot-sandals-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-sandalias-shamma-correr/",
+      "title": "Mi opinión sobre las sandalias Shamma para correr",
+      "file": "src/imported/posts/shamma-sandals-review-barefoot-running.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-sandalias-safita-cuero-drifter/",
+      "title": "Mi opinión sobre las sandalias Safita de cuero Drifter",
+      "file": "src/imported/posts/drifter-leather-safita-sandals-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/lista-completa-sandalias-barefoot-verano-2026/",
+      "title": "Lista completa de sandalias barefoot para el verano de 2026",
+      "file": "src/imported/posts/minimalist-summer-sandals.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-oesh-townie-bailarinas/",
+      "title": "Mi opinión sobre Oesh Townie Flats",
+      "file": "src/imported/posts/oesh-townie-flats-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/guia-regalos-nerd-pies-vida/",
+      "title": "Una guía de regalos para el nerd de los pies en tu vida",
+      "file": "src/imported/posts/barefoot-minimalist-shoes-gift-guide.md",
+      "priority": 1
+    },
+    {
+      "url": "/lista-completa-botas-barefoot-hombres-mujeres/",
+      "title": "Lista completa de botas barefoot para hombres y mujeres",
+      "file": "src/imported/posts/barefoot-minimalist-womens-boots-full-list.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-botas-invierno-be-lenka/",
+      "title": "Be Lenka Winter opiniones 2026: tallas y evolución a Winter 3.0",
+      "file": "src/imported/posts/belenka-winter-boots-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/guia-estilo-combinar-botas-barefoot/",
+      "title": "Guía de estilo para combinar botas barefoot y minimalistas",
+      "file": "src/imported/posts/barefoot-minimalist-boots-styling-guide.md",
+      "priority": 1
+    },
+    {
+      "url": "/es-exactamente-zapato-barefoot-o-minimalista/",
+      "title": "¿Qué es exactamente un zapato barefoot o minimalista?",
+      "file": "src/imported/posts/what-is-a-barefoot-minimalist-shoe.md",
+      "priority": 1
+    },
+    {
+      "url": "/como-cuidar-barefoot-minimalistas/",
+      "title": "Cómo cuidar tus zapatos barefoot/minimalistas",
+      "file": "src/imported/posts/barefoot-minimalist-shoe-care-how-to.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-the-storehouse-bailarinas-asequible/",
+      "title": "Mi opinión sobre The Storehouse Flats: asequible y bueno para los pies",
+      "file": "src/imported/posts/storehouse-flats-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-bailarinas-cinderollies/",
+      "title": "Mi opinión sobre las bailarinas Cinderollies",
+      "file": "src/imported/posts/cinderollies-ballet-flats-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-etsy-sandalias-griegas/",
+      "title": "Mi opinión sobre Etsy de sandalias griegas",
+      "file": "src/imported/posts/grecian-sandals-etsy-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-sandalias-crupon/",
+      "title": "Mi opinión sobre sandalias Crupon",
+      "file": "src/imported/posts/crupon-sandals-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-oesh-dream-bailarinas/",
+      "title": "Mi opinión sobre Oesh Dream Flats",
+      "file": "src/imported/posts/oesh-dream-flats-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-mocasines-sandalias-zuzii/",
+      "title": "Mi opinión sobre mocasines (y sandalias) Zuzii",
+      "file": "src/imported/posts/zuzii-loafers-sandals-review.md",
+      "priority": 1
+    },
+    {
+      "url": "/amazon-finds-barefoot-con-devoluciones/",
+      "title": "Amazon Finds: zapatos barefoot con devoluciones gratuitas",
+      "file": "src/imported/posts/barefoot-minimalist-shoe-brands-free-shipping.md",
+      "priority": 1
+    },
+    {
+      "url": "/lista-completa-barefoot-minimalista-asequible/",
+      "title": "Lista completa de calzado barefoot y minimalista asequible",
+      "file": "src/imported/posts/affordable-barefoot-minimalist-shoes.md",
+      "priority": 1
+    },
+    {
+      "url": "/lista-completa-barefoot-vestir-mujer/",
+      "title": "Lista completa de zapatos barefoot de vestir para mujer",
+      "file": "src/imported/posts/barefoot-minimalist-dress-shoes-women.md",
+      "priority": 1
+    },
+    {
+      "url": "/opinion-botas-ninos-bobux/",
+      "title": "Botas para niños Bobux opiniones 2026: talla, ajuste y modelos",
+      "file": "src/imported/posts/bobux-kids-boots-review.md",
+      "priority": 1
+    }
+  ]
+}

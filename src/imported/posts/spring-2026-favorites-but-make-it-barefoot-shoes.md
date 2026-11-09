@@ -9,7 +9,7 @@ sourceType: Artículo
 contentType: Artículo
 sourceId: 42677
 sourceSlug: spring-2026-favorites-but-make-it-barefoot-shoes
-sourceModified: '2026-09-25T18:00:00'
+sourceModified: '2026-11-09T00:00:00Z'
 image: "/assets/images/guides/favoritos-barefoot-primavera-2026.png"
 imageAlt: "Bailarinas y zapatillas barefoot de primavera sobre un banco de madera"
 tags: ["listas", "primavera", "zapatos-barefoot", "zapatillas", "estilo"]

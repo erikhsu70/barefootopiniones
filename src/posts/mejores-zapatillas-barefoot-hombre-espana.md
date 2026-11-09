@@ -22,6 +22,7 @@ faqItems:
     answer: "Saguaro Roam I es la recomendación económica para diario. Ofrece puntera amplia, plataforma plana y upper flexible, aunque no sustituye una zapatilla técnica para trail o entrenamientos intensos."
   - question: "¿Puedo empezar a correr directamente con zapatillas barefoot?"
     answer: "No conviene mantener de golpe el mismo volumen si vienes de mucha amortiguación o drop. Alterna calzado, empieza con bloques cortos y aumenta según tu recuperación; dolor persistente requiere parar y consultar a un profesional sanitario."
+sourceModified: '2026-11-09T00:00:00Z'
 ---
 
 En las zapatillas barefoot de hombre hay un error frecuente: comprar la horma más grande disponible y asumir que tamaño equivale a anchura. Un pie largo puede tener talón estrecho; un pie de talla media puede necesitar mucho volumen sobre los dedos. La mejor elección aparece al cruzar **forma del pie, actividad y cantidad de suelo que quieres sentir**.

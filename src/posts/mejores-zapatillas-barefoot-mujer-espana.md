@@ -22,6 +22,7 @@ faqItems:
     answer: "No. Algunas marcas separan hormas de mujer y hombre, otras usan modelos unisex y otras solo cambian tallas o colores. La medida interior, la forma de la puntera, el volumen y la sujeción importan más que la etiqueta de género."
   - question: "¿Cuánto espacio debe quedar delante de los dedos?"
     answer: "Debe quedar margen para que los dedos no choquen al caminar, pero sin que el talón se levante ni el pie se deslice. La cifra adecuada depende del uso y del pie; compara la medida de ambos pies con la guía específica del modelo."
+sourceModified: '2026-11-09T00:00:00Z'
 ---
 
 La mejor zapatilla barefoot de mujer no es necesariamente la versión pequeña de un modelo de hombre. Tampoco es la que tiene más colores o la suela más fina. Tiene que respetar la forma del pie, sujetar bien el talón y resolver una actividad concreta: caminar por ciudad, correr, entrenar fuerza o vestir con una sneaker que no parezca técnica.
