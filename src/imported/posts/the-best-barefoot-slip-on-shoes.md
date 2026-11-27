@@ -17,8 +17,6 @@ language: es
 translatedFrom: en
 ---
 
-# 10 mejores zapatos barefoot sin cordones
-
 Estos son los 10 slip-ons barefoot que compararía si quieres calzarte rápido sin que el zapato apriete delante o se salga por detrás.
 
 1. Bohempia Velik

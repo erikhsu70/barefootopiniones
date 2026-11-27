@@ -17,8 +17,6 @@ language: es
 translatedFrom: en
 ---
 
-# 12 mejores marcas de calzado barefoot
-
 No existe una marca que le vaya bien a todo el mundo. Estas son las 12 que miraría primero según tu tipo de pie, el uso y lo minimalista que quieras sentir el calzado.
 
 1. Be Lenka

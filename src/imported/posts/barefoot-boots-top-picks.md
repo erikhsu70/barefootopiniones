@@ -17,8 +17,6 @@ language: es
 translatedFrom: en
 ---
 
-# 8 mejores botas barefoot para frío y lluvia
-
 Estas son las 8 botas barefoot que compararía para caminar por ciudad, soportar el invierno o salir por caminos sin volver a encerrar los dedos.
 
 1. Freet Mudee L2
