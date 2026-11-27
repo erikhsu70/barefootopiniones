@@ -56,6 +56,9 @@ const retiredPageDestinations = {
 };
 
 const postSlugOverrides = {
+  "best-barefoot-minimalist-shoe-brands": "mejores-marcas-barefoot-minimalista",
+  "barefoot-boots-top-picks": "botas-barefoot-favoritas",
+  "the-best-barefoot-slip-on-shoes": "mejores-barefoot-sin-cordones-dia-dia",
   "barefoot-insoles-review": "mejores-plantillas-usar-con-barefoot",
   "barefoot-resources": "recursos-fundamentales-comprender-movimiento",
   "affordable-barefoot-minimalist-shoes": "lista-completa-barefoot-minimalista-asequible",
