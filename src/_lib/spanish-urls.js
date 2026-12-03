@@ -56,6 +56,9 @@ const retiredPageDestinations = {
 };
 
 const postSlugOverrides = {
+  "why-uggs-arent-good-for-your-feet": "uggs-no-son-buenas-pies-ponerse-lugar",
+  "the-8-best-vegan-barefoot-winter-boots": "8-mejores-botas-barefoot-veganas-invierno",
+  "barefoot-dress-shoes-for-kids": "barefoot-vestir-ninos",
   "best-barefoot-minimalist-shoe-brands": "mejores-marcas-barefoot-minimalista",
   "barefoot-boots-top-picks": "botas-barefoot-favoritas",
   "the-best-barefoot-slip-on-shoes": "mejores-barefoot-sin-cordones-dia-dia",
