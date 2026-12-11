@@ -56,6 +56,9 @@ const retiredPageDestinations = {
 };
 
 const postSlugOverrides = {
+  "barefoot-minimalist-dress-shoes-women": "zapatos-vestir-barefoot-femenino-lista",
+  "barefoot-minimalist-kids-shoe-favorites": "barefoot-minimalistas-favoritos-ninos",
+  "custom-barefoot-shoe-brands-for-hard-to-fit-feet": "mejores-marcas-barefoot-personalizados-pies",
   "why-uggs-arent-good-for-your-feet": "uggs-no-son-buenas-pies-ponerse-lugar",
   "the-8-best-vegan-barefoot-winter-boots": "8-mejores-botas-barefoot-veganas-invierno",
   "barefoot-dress-shoes-for-kids": "barefoot-vestir-ninos",
