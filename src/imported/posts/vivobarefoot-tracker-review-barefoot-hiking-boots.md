@@ -51,7 +51,7 @@ La suela del modelo que probamos tenía tacos de alrededor de 6 mm. Dio buen res
 
 En flexibilidad estaba en un punto lógico para su uso. Era más rígida que mis zapatos cotidianos, pero se doblaba con las manos y acompañaba la flexión del pie. Para mí esa combinación tenía más sentido que perseguir la suela más fina posible en una ruta con piedras.
 
-Si vienes de calzado muy amortiguado, la sensación puede resultar intensa al principio. Haría salidas cortas antes de estrenarlas en una caminata de varias horas. En [cómo empezar con zapatillas barefoot](/zapatillas-barefoot-principiantes-como-empezar/) explico por qué prefiero aumentar el tiempo poco a poco en vez de obligar al pie a adaptarse en un fin de semana.
+Si vienes de calzado muy amortiguado, la sensación puede resultar intensa al principio. Haría salidas cortas antes de estrenarlas en una caminata de varias horas. En mi experiencia al [empezar con el barefoot](/barefoot/) explico por qué prefiero aumentar el tiempo poco a poco en vez de obligar al pie a adaptarse en un fin de semana.
 
 ## ¿Eran realmente impermeables?
 
